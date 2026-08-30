@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "0.84.4",
+  "packages": [
+    "npm:@amartinr/pi-searxng",
+    "npm:pi-llama-cpp",
+    "npm:pi-smart-fetch",
+    "npm:@amartinr/pi-bifrost-reasoning-fix"
+  ],
+  "defaultThinkingLevel": "high",
+  "defaultProvider": "gateway",
+  "defaultModel": "deepseek/deepseek-v4-flash",
+  "theme": "dark"
+}

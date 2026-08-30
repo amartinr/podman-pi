@@ -1,0 +1,35 @@
+services:
+  pi:
+    image: amartinr/pi
+    container_name: pi
+    network_mode: pasta
+
+    stdin_open: true
+    tty: true
+
+    userns_mode: "keep-id:uid=${UID},gid=${GID}"
+
+    dns:
+      - 169.254.1.1
+    sysctls:
+      net.ipv4.ping_group_range: "${UID} ${GID}"
+
+    environment:
+      - SSH_AUTH_SOCK=/run/user/${UID}/ssh-agent.socket
+      - GIT_SSH_COMMAND=ssh -o StrictHostKeyChecking=accept-new
+
+    volumes:
+      - agent:/home/pi/.pi/agent
+      - ~/.pi/agent/settings.json:/home/pi/.pi/agent/settings.json
+      - ~/.pi/agent/models.json:/home/pi/.pi/agent/models.json
+      - ~/.pi/agent/AGENTS.md:/home/pi/.pi/agent/AGENTS.md
+      - ~/.pi/agent/skills:/home/pi/.pi/agent/skills
+      - ~/.pi/agent/extensions:/home/pi/.pi/agent/extensions
+      - ${XDG_RUNTIME_DIR}/ssh-agent.socket:/run/user/${UID}/ssh-agent.socket:ro
+
+
+x-podman:
+  in_pod: false
+
+volumes:
+  agent:
