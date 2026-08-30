@@ -38,7 +38,7 @@ podman-compose run --rm -v $WORKDIR:/work pi
 | `.env` | UID/GID used for `keep-id` (see below) |
 | `Containerfile` | Image definition |
 | `podman-compose.yml` | Container runtime configuration |
-| `agent/settings.json` | Agent settings. The `packages` field lists extensions used by the author; replace with your own |
+| `agent/settings.json` | Agent settings. The `packages` field lists extensions used by me; replace with your own |
 | `agent/models.json` | Model providers (secrets via environment variables) |
 | `agent/AGENTS.md` | Agent instructions |
 | `agent/skills/` | Agent skills |
