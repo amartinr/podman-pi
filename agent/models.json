@@ -1,7 +1,7 @@
 {
   "providers": {
     "gateway": {
-      "baseUrl": "http://$GATEWAY_BASE_URL/v1",
+      "baseUrl": "<gateway_base_url>",
       "api": "openai-completions",
       "apiKey": "${GATEWAY_API_KEY}",
       "compat": {
