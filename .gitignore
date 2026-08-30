@@ -1,7 +1,11 @@
-# Ficheros que no se versionan en el repo
+# local secrets
 .env
+agent/auth.json
+
+# generated state
 agent/npm/
 agent/sessions/
-agent/extensions/
 agent/models-store.json
-agent/auth.json
+
+# not distributed
+agent/extensions/
