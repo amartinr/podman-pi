@@ -1,0 +1,7 @@
+# Ficheros que no se versionan en el repo
+.env
+agent/npm/
+agent/sessions/
+agent/extensions/
+agent/models-store.json
+agent/auth.json
